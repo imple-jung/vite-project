@@ -1,0 +1,2 @@
+/* Replace importing tailwindcss package directly with Tailwind's directive-based entrypoints */
+@tailwind utilities;
